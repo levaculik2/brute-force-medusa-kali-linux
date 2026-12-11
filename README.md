@@ -31,10 +31,10 @@ brute-force-medusa-kali-linux/
 │   ├── users.txt
 │   └── passwords.txt
 └── images/
-    ├── 01-nmap-ftp.png
-    ├── 02-wordlists.png
-    ├── 03-medusa-ataque.png
-    └── 04-acesso-ftp.png
+    ├── 1-nmap_projeto_DIO.png
+    ├── 2-wordlists_projeto_DIO.png
+    ├── 3-medusa_ataque_DIO.png
+    └── 4-acesso_ftp_DIO.png
 ```
 
 ---
@@ -53,7 +53,7 @@ nmap -sV -p 21 192.168.56.11
 - Porta `21/tcp` identificada como `open` (ex.: `vsftpd 2.3.4`).
 - O serviço aceita conexões remotas sem bloqueio imediato por tentativas falhadas.
 
-![Varredura Nmap na porta FTP](images/01-nmap-ftp.png)
+![Varredura Nmap na porta FTP](images/1-nmap_projeto_DIO.png)
 
 ---
 
@@ -64,7 +64,7 @@ Para tornar o teste mais eficiente e realista em ambiente de laboratório, foram
 - `users.txt`: contendo possíveis nomes de utilizadores.
 - `passwords.txt`: contendo senhas comuns e padrões fracos.
 
-![Wordlists de usuários e senhas](images/02-wordlists.png)
+![Wordlists de usuários e senhas](images/2-wordlists_projeto_DIO.png)
 
 ---
 
@@ -87,7 +87,7 @@ medusa -h 192.168.56.11 -U users.txt -P passwords.txt -M ftp -t 6
 
 O Medusa identificou com sucesso uma combinação válida de credenciais no serviço avaliado (destacada como `[SUCCESS]` no terminal).
 
-![Resultado do ataque com Medusa](images/03-medusa-ataque.png)
+![Resultado do ataque com Medusa](images/3-medusa_ataque_DIO.png)
 
 ---
 
@@ -99,7 +99,7 @@ Para confirmar a vulnerabilidade, foi realizada uma conexão manual ao servidor 
 ftp 192.168.56.11
 ```
 
-![Acesso validado ao servidor FTP](images/04-acesso-ftp.png)
+![Acesso validado ao servidor FTP](images/4-acesso_ftp_DIO.png)
 
 ---
 
